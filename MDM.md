@@ -25,7 +25,7 @@ The Rock Checkin iPad supports configuration via Mobile Device Management system
 The [AppConfig generator](https://appconfig.jamfresearch.com) is an easy way to create your managed plist files using a GUI instead of writing the XML by hand. While this tool is provided by JAMF, it creates standard plist files that should work with most MDM providers.
 
 Using the generator is simple:
-1) Download and unzip [this specfile](https://github.com/SparkDevNetwork/Rock-Checkin/files/6307653/specfile.xml.zip)
+1) Download and unzip [this specfile](https://github.com/SparkDevNetwork/Rock-Checkin/files/6307653/specfile.xml.zip), you can also see the contents and copy/paste from [[MDM Spec File]].
 1) Upload it to the [AppConfig generator](https://appconfig.jamfresearch.com)
 1) Select "Configure"
 1) Change settings to match your needs
