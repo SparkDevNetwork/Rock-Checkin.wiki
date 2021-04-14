@@ -19,3 +19,16 @@ The Rock Checkin iPad supports configuration via Mobile Device Management system
 | ui_foreground_color | String | #ffffff | The foreground color used for certain screens, such as the camera screen. |
 | camera_position | String | front | Which camera to use for scanning barcodes, must contain the value _front_ or the value _rear_. |
 | camera_exposure | Double | 0.5 | Can be set to a value between _0.0_ and _1.0_ to adjust the exposure of the camera when scanning barcodes. |
+
+## AppConfig Generator
+
+The [AppConfig generator](https://appconfig.jamfresearch.com) is an easy way to create your managed plist files using a GUI instead of writing the XML by hand. While this tool is provided by JAMF, it creates standard plist files that should work with most MDM providers.
+
+Using the generator is simple:
+1) Download and unzip [this specfile](https://github.com/SparkDevNetwork/Rock-Checkin/files/6307653/specfile.xml.zip)
+1) Upload it to the [AppConfig generator](https://appconfig.jamfresearch.com)
+1) Select "Configure"
+1) Change settings to match your needs
+1) Submit the form and download/copy your plist.
+
+**Note:** *This tool will generate a plist that includes values for all checkin options. If you want to allow some options to be user-configurable, you will need to open the generated plist file in a text editor and delete values you don't want to set.*
