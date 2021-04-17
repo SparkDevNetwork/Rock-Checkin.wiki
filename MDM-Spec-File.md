@@ -12,20 +12,22 @@ This MDM spec file matches the configuration options in version 1.10.0 of the Ro
 				<value>true</value>
 			</defaultValue>
 		</boolean>
-		<integer keyName="cache_duration">
+		<string keyName="cache_duration">
 			<defaultValue>
 				<value>1440</value>
 			</defaultValue>
-		</integer>
+			<constraint pattern="[0-9]+" />
+		</string>
 		<boolean keyName="enable_label_cutting">
 		</boolean>
 		<string keyName="printer_override">
 		</string>
-		<integer keyName="printer_timeout">
+		<string keyName="printer_timeout">
 			<defaultValue>
 				<value>2</value>
 			</defaultValue>
-		</integer>
+			<constraint pattern="[0-9]+" />
+		</string>
 		<boolean keyName="bluetooth_printing">
 		</boolean>
 		<boolean keyName="in_app_settings">
@@ -33,11 +35,12 @@ This MDM spec file matches the configuration options in version 1.10.0 of the Ro
 				<value>true</value>
 			</defaultValue>
 		</boolean>
-		<integer keyName="in_app_settings_delay">
+		<string keyName="in_app_settings_delay">
 			<defaultValue>
 				<value>2</value>
 			</defaultValue>
-		</integer>
+			<constraint pattern="[0-9]+" />
+		</string>
 		<string keyName="ui_background_color">
 			<defaultValue>
 				<value>#636363</value>
@@ -57,8 +60,7 @@ This MDM spec file matches the configuration options in version 1.10.0 of the Ro
 			<defaultValue>
 				<value>.5</value>
 			</defaultValue>
-			<constraints  min="0" max="1" >
-			</constraints>
+			<constraints min="0" max="1" />
 		</float>
 	</dict>
 	<presentation defaultLocale="en-US">
@@ -85,6 +87,7 @@ This MDM spec file matches the configuration options in version 1.10.0 of the Ro
 			<description>
 				<language value="en-US">How long in seconds to cache labels if caching is enabled.</language>
 			</description>
+
 		</field>
 		<field keyName="enable_label_cutting" type="checkbox">
 			<label>
