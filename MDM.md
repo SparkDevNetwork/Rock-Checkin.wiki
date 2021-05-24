@@ -32,3 +32,13 @@ Using the generator is simple:
 1) Submit the form and download/copy your plist.
 
 **Note:** *This tool will generate a plist that includes values for all checkin options. If you want to allow some options to be user-configurable, you will need to open the generated plist file in a text editor and delete values you don't want to set.*
+
+## Provider-Specific Notes
+
+### Mosyle
+The AppConfig generator will create a full plist file, but Mosyle only wants the configuration dictionary. You will need to either use the button for "Copy Dictionary" or manually copy the correct part of the file. You only want this part:
+```
+<dict>
+    ...
+</dict>
+```
