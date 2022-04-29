@@ -174,7 +174,7 @@ This MDM spec file matches the configuration options in version 1.10.0 of the Ro
 				<language value="en-US">Camera Exposure</language>
 			</label>
 			<description>
-				<language value="en-US">Can be set to a value between 0.0 and 1.0 to adjust the exposure of the camera when scanning barcodes.</language>
+				<language value="en-US">Can be set to a value between .0 and 1.0 to adjust the exposure of the camera when scanning barcodes. (Don't include a leading 0)</language>
 			</description>
 		</field>
 	</presentation>
